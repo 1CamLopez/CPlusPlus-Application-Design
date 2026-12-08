@@ -23,3 +23,22 @@ Source: Epic Games, Unreal Engine Behavior Trees Documentation.
 
 Module 11
 The Presentation is available via this link: https://docs.google.com/presentation/d/13RnFIMQLEJ_zC_TvxDUBs9o3e2mqn3gUOGhIukDk1eQ/edit?slide=id.h3aca7f2f311069de_0_193#slide=id.h3aca7f2f311069de_0_193
+Module 10
+
+# Future of My Application
+
+In five years from now, I see The Cursed Dungeon to be developed into a full-fledged dark fantasy RPG with turn-based battles, dungeons, character progression, and intelligent enemies. Some tasks associated with the game development may be automated using AI.
+
+## Tasks AI Could Automate
+
+1. **Code testing and debugging:** AI could be used to generate test cases and find bugs and suggest possible ways to fix them. It will help to save some time and improve the quality of the game development process.
+
+2. **Procedural content generation:** AI could be helpful in generating dungeons, enemy fights and dialogue for characters. It will help to increase the amount of content available in the game and offer more diverse gameplay.
+
+3. **Performance optimization:** AI could analyze the code written in C++ and suggest where there is a need to improve performance by optimizing algorithms and reducing unnecessary memory usage. This task will be particularly useful when the game becomes larger.
+
+## Tasks Human Developers Should Remain Responsible For
+
+1. **Creative direction and game design:** Human developers should stay in charge of the story, atmosphere, combat system, and other things related to the player experience in the game.
+
+2. **Verification of the Code and Security Issues:** The code produced by artificial intelligence needs to be verified by humans, since AI may make mistakes. Humans need to take responsibility for making technical decisions.
